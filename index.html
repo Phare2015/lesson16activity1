@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Object properties</title>
+    </head>
+    <body>
+        <h2>JavaScript object properties </h2>
+        <p>There are two different ways to access an object property:</p>
+        <p>You can use .property or ["property"]</p>
+
+        <p id="demo"></p>
+
+        <script>
+            var person={
+                firstname: "Kayla",
+                Surname: "Andeyo",
+                age: "15",
+                eyecolor: "brown",
+                percentage: "85.5",
+            };
+            
+document.getElementById("demo").innerHTML = "My Name is " + person["firstname"] + " " + person["surname"] + "and I am " + person.age + " years old. My eyes color is " + person["eyecolor"] + " and my percentage is " + person.percentage;
+            
+            
+                    </script>
+    </body>
+</html>
